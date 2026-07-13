@@ -1,0 +1,37 @@
+CLICK PLC Scanner (GUI)
+Copyright (C) 2026 Jesse Roberts / Compass Cyber Guard
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License version 3, as published by the Free
+Software Foundation. See the LICENSE file for the full text.
+
+-------------------------------------------------------------------------------
+Attribution
+-------------------------------------------------------------------------------
+
+This project is an independent, from-scratch reimplementation. Its protocol
+data maps and byte-level layouts were derived from the public reference tooling:
+
+    cutaway-security/click-plc-scanner
+    https://github.com/cutaway-security/click-plc-scanner
+    Author: Don C. Weber (Cutaway Security)
+    License: GNU General Public License v3.0
+
+Specifically, the following reference data was adapted from that project and the
+AutomationDirect CLICK PLC user documentation:
+
+  - The CLICK PLC Modbus address-type map (X, Y, C, T, CT, SC, DS, DD, DH, DF,
+    TD, CTD, SD, XD, YD, TXT) including function codes, base addresses, ranges,
+    word sizes, and data formats.
+  - The CLICK SD-register offsets used for device information (firmware in
+    SD5/SD6, IP in SD80-83, subnet in SD84-87, gateway in SD88-91, EtherNet/IP
+    status in SD101-102, MAC in SD188-193).
+  - The EtherNet/IP List Identity response byte offsets and CIP object/attribute
+    identifiers (Identity 0x01, Assembly 0x04, TCP/IP Interface 0xF5, Ethernet
+    Link 0xF6).
+
+The Modbus TCP and EtherNet/IP/CIP transport code in this project was written
+independently using only the Python standard library.
+
+As required by the GPL, modifications and this derivation are noted here and in
+the source file headers.
